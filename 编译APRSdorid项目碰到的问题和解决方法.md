@@ -37,7 +37,7 @@ mapsApiKey=AIzaSyBpmgUMrxAOvsUuk3_fhMR8z_-Oq9rb32Y
         <isset property="env.ANDROID_HOME" />
     </condition>
 
-另外有一个简版的 APRSdroid纯Java环境的项目，去掉了TNC和外设，只能登录APRS-IS服务器，可以收发信标和消息，大家可以参考，我更喜欢玩TNC拖网，如果只玩联网，微信足以。
+另外有一个简版的 APRSdroid纯Java环境的项目，去掉了TNC和外设，只能登录APRS-IS服务器，可以收发信标和消息，大家可以参考，我更喜欢玩TNC脱网，如果只玩联网，微信足以。
 原库在Google，我拉取到github
 https://github.com/huanghuorong/aprsdroid-k4jcw
 
