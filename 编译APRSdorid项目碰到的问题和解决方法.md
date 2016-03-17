@@ -1,6 +1,8 @@
 博客：编译APRSdorid项目碰到的问题和解决方法
+http://bbs.adsmogo.com/showforum-31.aspx
+
 作者：BI7JTA 2016-3-16
-|
+
 scalac:
    [scalac] Compiling 49 source files to /work_public/demo_aprs2/aprsdroid/bin/classes
    [scalac] /work_public/demo_aprs2/aprsdroid/src/AprsPacket.scala:11: warning: Octal escape literals are deprecated, use \u0000 instead.
@@ -23,13 +25,19 @@ scalac:
    [scalac]                                                                         ^
    [scalac] one warning found
    [scalac] 5 errors found
+
 **解决方法：
+http://bbs.adsmogo.com/showforum-31.aspx
 1，使用1.7 for mac版本的jdk，1.8的会报错，更改ant的启动脚本的JAVA_HOME变量即可；
+
 2，地图问题，需要安装adt并使用编译环境 Google Inc.:Google APIs:19
 
 **新增一个文件local.properties，加入android sdk目录和Google map key，注意需要屏蔽build.xml的系统变了ANDROID_HOME的检查，否则报错。
+
 sdk.dir=/work_tools/adt-bundle-mac-x86_64-20131030/sdk
+
 mapsApiKey=AIzaSyBpmgUMrxAOvsUuk3_fhMR8z_-Oq9rb32Y
+
 
 <!-- 注释一下ANDROID_HOME的环境变量检查 -->
     <property environment="env" />
